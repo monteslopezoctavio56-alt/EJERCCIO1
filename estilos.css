@@ -1,0 +1,34 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8FAFC;
+}
+
+#cabecera-portal {
+    background-color: #1E293B;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #1E40AF;
+    text-transform: uppercase;
+}
+
+.nota-destacada {
+    background-color: #FEF3C7;
+    font-style: italic;
+}
+
+p {
+    color: #64748B;
+}
+
+.alerta-historica {
+    color: #92400E;
+    font-weight: bold;
+}
+
+#dato-critico {
+    color: #B91C1C;
+}
